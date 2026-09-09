@@ -13,7 +13,6 @@ DELETE FROM `mod_mko_map_lock`;
 -- Records of mod_mko_map_lock
 -- ----------------------------
 
-INSERT INTO `mod_mko_map_lock` VALUES ('530', '4080', '奎尔丹纳斯岛');
 INSERT INTO `mod_mko_map_lock` VALUES ('571', '3537', '北风苔原');
 INSERT INTO `mod_mko_map_lock` VALUES (null, '495', '嚎风峡湾');
 INSERT INTO `mod_mko_map_lock` VALUES (null, '65', '龙骨荒野');
