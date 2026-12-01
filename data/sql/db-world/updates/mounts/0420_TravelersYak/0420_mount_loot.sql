@@ -1,8 +1,8 @@
 -- ============================================================
 -- mod-custom-content: 坐骑掉落：雄壮远足牦牛
--- Mount ID: 0420
+-- Resource ID: 0420
 -- Job: mount_0420
--- Date: 2026-09-08
+-- Date: 2026-11-30
 -- Author: acore-resouces build-mount-patch
 -- Database: db-world
 -- ============================================================

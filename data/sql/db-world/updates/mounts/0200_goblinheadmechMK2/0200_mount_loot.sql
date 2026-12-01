@@ -1,8 +1,8 @@
 -- ============================================================
 -- mod-custom-content: 坐骑掉落：机甲大亨MK2型
--- Mount ID: 0200
+-- Resource ID: 0200
 -- Job: mount_0200
--- Date: 2026-09-08
+-- Date: 2026-11-30
 -- Author: acore-resouces build-mount-patch
 -- Database: db-world
 -- ============================================================

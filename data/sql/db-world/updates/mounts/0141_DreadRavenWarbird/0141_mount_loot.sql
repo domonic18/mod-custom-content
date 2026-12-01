@@ -1,8 +1,8 @@
 -- ============================================================
 -- mod-custom-content: 坐骑掉落：腐化恐翼鸦
--- Mount ID: 0141
+-- Resource ID: 0141
 -- Job: mount_0141
--- Date: 2026-09-08
+-- Date: 2026-11-30
 -- Author: acore-resouces build-mount-patch
 -- Database: db-world
 -- ============================================================

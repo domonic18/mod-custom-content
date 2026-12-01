@@ -1,8 +1,8 @@
 -- ============================================================
 -- mod-custom-content: 坐骑掉落：梦光符文牡鹿
--- Mount ID: 0003
+-- Resource ID: 0003
 -- Job: mount_0003
--- Date: 2026-09-08
+-- Date: 2026-11-30
 -- Author: acore-resouces build-mount-patch
 -- Database: db-world
 -- ============================================================

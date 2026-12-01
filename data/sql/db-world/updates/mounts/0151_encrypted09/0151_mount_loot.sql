@@ -1,8 +1,8 @@
 -- ============================================================
 -- mod-custom-content: 坐骑掉落：狡狐魔使
--- Mount ID: 0151
+-- Resource ID: 0151
 -- Job: mount_0151
--- Date: 2026-09-08
+-- Date: 2026-11-30
 -- Author: acore-resouces build-mount-patch
 -- Database: db-world
 -- ============================================================

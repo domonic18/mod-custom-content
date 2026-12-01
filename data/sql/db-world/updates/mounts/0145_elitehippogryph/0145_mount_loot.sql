@@ -1,8 +1,8 @@
 -- ============================================================
 -- mod-custom-content: 坐骑掉落：翡翠角鹰兽
--- Mount ID: 0145
+-- Resource ID: 0145
 -- Job: mount_0145
--- Date: 2026-09-09
+-- Date: 2026-11-30
 -- Author: acore-resouces build-mount-patch
 -- Database: db-world
 -- ============================================================

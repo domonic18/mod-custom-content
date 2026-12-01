@@ -1,8 +1,8 @@
 -- ============================================================
 -- mod-custom-content: 坐骑掉落：衰变凯帕铀火箭
--- Mount ID: 0352
+-- Resource ID: 0352
 -- Job: mount_0352
--- Date: 2026-09-08
+-- Date: 2026-11-30
 -- Author: acore-resouces build-mount-patch
 -- Database: db-world
 -- ============================================================

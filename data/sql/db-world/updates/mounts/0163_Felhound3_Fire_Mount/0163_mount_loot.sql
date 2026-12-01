@@ -1,8 +1,8 @@
 -- ============================================================
 -- mod-custom-content: 坐骑掉落：安托兰灼焦恶犬
--- Mount ID: 0163
+-- Resource ID: 0163
 -- Job: mount_0163
--- Date: 2026-09-08
+-- Date: 2026-11-30
 -- Author: acore-resouces build-mount-patch
 -- Database: db-world
 -- ============================================================
