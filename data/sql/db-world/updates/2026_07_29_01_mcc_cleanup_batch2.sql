@@ -10,20 +10,26 @@
 --   其中 7 个坐骑因模型显示异常已从 acore-resouces 系统删除；
 --   6 个坐骑迁移至 mounts/{id:04d}_{slug}/ 新结构（item_entry 以 YAML 为准）。
 --   该批坐骑无任何玩家使用（测试账号除外），可安全清理。
+--
+-- 2026-12-18 修订（生产库还原实导入验证发现）：
+--   dbimport 按文件名升序执行，本文件排在所有 mounts/NNNN_*_mount_add.sql /
+--   NNNN_mount_loot.sql 之后，全量首导时会把管线刚插入的行再删掉。
+--   因此本文件只保留「管线不再生成」的行的 DELETE：
+--   - 9140013 烈焰蝎子(#16) / 9140021 雄壮商队雷龙(#24) / 9140029 粘够(#32)
+--     仍是在役坐骑，creature 三表行由 mounts/0016|0024|0032 重新生成，不再在此删除；
+--   - 原 loot_batch2 的 19 条掉落已全部由 YAML drop 块声明并由
+--     mounts/NNNN_*_mount_loot.sql DELETE+INSERT 重建，不再在此删除。
 -- ============================================================
 
 -- --------------------------------------------------------
--- 1. creature_template：13 个坐骑 creature
+-- 1. creature_template：10 个废弃/退役坐骑 creature
 -- --------------------------------------------------------
 DELETE FROM `creature_template` WHERE `entry` IN (
-    9140009,  -- 石牙斗猪
-    9140013,  -- 烈焰蝎子
-    9140017,  -- 茉莉
-    9140020,  -- 跃泽吮血蛛
-    9140021,  -- 雄壮商队雷龙
+    9140009,  -- 石牙斗猪（调试未通过退役）
+    9140017,  -- 茉莉（调试未通过退役）
+    9140020,  -- 跃泽吮血蛛（调试未通过退役）
     9140025,  -- 熔岩蝎子坐骑（已废弃）
     9140027,  -- 好狗（已废弃）
-    9140029,  -- 粘够
     9140034,  -- 迷彩熊（已废弃）
     9140036,  -- 恐角熊（已废弃）
     9140037,  -- 武装熊（已废弃）
@@ -32,20 +38,20 @@ DELETE FROM `creature_template` WHERE `entry` IN (
 );
 
 -- --------------------------------------------------------
--- 2. creature_template_model：同 13 个 CreatureID
+-- 2. creature_template_model：同 10 个 CreatureID
 -- --------------------------------------------------------
 DELETE FROM `creature_template_model` WHERE `CreatureID` IN (
-    9140009, 9140013, 9140017, 9140020, 9140021,
-    9140025, 9140027, 9140029, 9140034, 9140036,
+    9140009, 9140017, 9140020,
+    9140025, 9140027, 9140034, 9140036,
     9140037, 9140038, 9140040
 );
 
 -- --------------------------------------------------------
--- 3. creature_model_info：13 个 DisplayID
+-- 3. creature_model_info：10 个 DisplayID
 -- --------------------------------------------------------
 DELETE FROM `creature_model_info` WHERE `DisplayID` IN (
-    140009, 140013, 140017, 140020, 140021,
-    140025, 140027, 140029, 140034, 140036,
+    140009, 140017, 140020,
+    140025, 140027, 140034, 140036,
     140037, 140038, 140040
 );
 
@@ -69,29 +75,10 @@ DELETE FROM `item_template` WHERE `entry` IN (
 
 -- --------------------------------------------------------
 -- 5. creature_loot_template：原 loot_batch2 的 19 条掉落记录
---    其中 16 条对应坐骑已迁移到 mounts/{id:04d}_*/ 重新生成
---    仅 (Entry=12264, Item=91013) 对应的烈焰蝎子 #16 在 YAML 中
---    无 DropInfo，按"以 YAML 为准"原则一并清理。
+--    2026-12-18 起不再在此删除：19 条 (Entry, Item) 已全部由 YAML drop 块
+--    声明，并由 mounts/NNNN_*_mount_loot.sql 以 DELETE+INSERT 重建；
+--    本文件按文件名排序在它们之后执行，在此删除会把管线产物清空。
 -- --------------------------------------------------------
-DELETE FROM `creature_loot_template` WHERE `Entry` = 639    AND `Item` = 91008;
-DELETE FROM `creature_loot_template` WHERE `Entry` = 2748   AND `Item` = 91005;
-DELETE FROM `creature_loot_template` WHERE `Entry` = 3977   AND `Item` = 91010;
-DELETE FROM `creature_loot_template` WHERE `Entry` = 4275   AND `Item` = 91018;
-DELETE FROM `creature_loot_template` WHERE `Entry` = 5709   AND `Item` = 91006;
-DELETE FROM `creature_loot_template` WHERE `Entry` = 7273   AND `Item` = 91011;
-DELETE FROM `creature_loot_template` WHERE `Entry` = 9019   AND `Item` = 91049;
-DELETE FROM `creature_loot_template` WHERE `Entry` = 10184  AND `Item` = 91041;
-DELETE FROM `creature_loot_template` WHERE `Entry` = 11502  AND `Item` = 91054;
-DELETE FROM `creature_loot_template` WHERE `Entry` = 11583  AND `Item` = 91022;
-DELETE FROM `creature_loot_template` WHERE `Entry` = 11982  AND `Item` = 91001;
-DELETE FROM `creature_loot_template` WHERE `Entry` = 12201  AND `Item` = 91033;
-DELETE FROM `creature_loot_template` WHERE `Entry` = 12264  AND `Item` = 91013;
-DELETE FROM `creature_loot_template` WHERE `Entry` = 14020  AND `Item` = 91042;
-DELETE FROM `creature_loot_template` WHERE `Entry` = 14834  AND `Item` = 91050;
-DELETE FROM `creature_loot_template` WHERE `Entry` = 15275  AND `Item` = 91043;
-DELETE FROM `creature_loot_template` WHERE `Entry` = 15276  AND `Item` = 91026;
-DELETE FROM `creature_loot_template` WHERE `Entry` = 15370  AND `Item` = 91014;
-DELETE FROM `creature_loot_template` WHERE `Entry` = 15727  AND `Item` = 91016;
 
 -- --------------------------------------------------------
 -- 6. updates：清除 batch2 文件的加载记录，避免孤儿记录
