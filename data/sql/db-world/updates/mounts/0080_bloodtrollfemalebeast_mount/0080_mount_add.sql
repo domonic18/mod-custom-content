@@ -1,8 +1,6 @@
 -- ============================================================
 -- mod-custom-content: 自定义坐骑：孢林抱齿兽
 -- Resource ID: 0080
--- Job: mount_0080
--- Date: 2026-11-30
 -- Author: acore-resouces build-mount-patch
 -- Database: db-world
 -- ============================================================

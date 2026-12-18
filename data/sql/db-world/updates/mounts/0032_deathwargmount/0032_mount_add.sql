@@ -1,8 +1,6 @@
 -- ============================================================
 -- mod-custom-content: 自定义坐骑：勇猛的战狼
 -- Resource ID: 0032
--- Job: mount_0032
--- Date: 2026-11-30
 -- Author: acore-resouces build-mount-patch
 -- Database: db-world
 -- ============================================================

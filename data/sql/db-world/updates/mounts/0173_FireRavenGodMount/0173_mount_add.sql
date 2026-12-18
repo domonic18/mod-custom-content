@@ -1,8 +1,6 @@
 -- ============================================================
 -- mod-custom-content: 自定义坐骑：奥利瑟拉佐尔的烈焰之爪
 -- Resource ID: 0173
--- Job: mount_0173
--- Date: 2026-11-30
 -- Author: acore-resouces build-mount-patch
 -- Database: db-world
 -- ============================================================
