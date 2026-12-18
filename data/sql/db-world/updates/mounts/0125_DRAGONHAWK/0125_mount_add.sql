@@ -1,8 +1,6 @@
 -- ============================================================
 -- mod-custom-content: 自定义坐骑：红色装甲龙鹰
 -- Resource ID: 0125
--- Job: mount_0125
--- Date: 2026-11-30
 -- Author: acore-resouces build-mount-patch
 -- Database: db-world
 -- ============================================================

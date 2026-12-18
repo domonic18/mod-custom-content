@@ -1,8 +1,6 @@
 -- ============================================================
 -- mod-custom-content: 自定义坐骑：芭美兹拉之手
 -- Resource ID: 0266
--- Job: mount_0266
--- Date: 2026-11-30
 -- Author: acore-resouces build-mount-patch
 -- Database: db-world
 -- ============================================================

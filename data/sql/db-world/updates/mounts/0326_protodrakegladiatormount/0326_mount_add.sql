@@ -1,8 +1,6 @@
 -- ============================================================
 -- mod-custom-content: 自定义坐骑：蓝色始祖幼龙
 -- Resource ID: 0326
--- Job: mount_0326
--- Date: 2026-11-30
 -- Author: acore-resouces build-mount-patch
 -- Database: db-world
 -- ============================================================

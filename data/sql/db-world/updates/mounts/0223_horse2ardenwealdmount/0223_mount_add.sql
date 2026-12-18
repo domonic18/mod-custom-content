@@ -1,8 +1,6 @@
 -- ============================================================
 -- mod-custom-content: 自定义坐骑：迅捷厄蹄马
 -- Resource ID: 0223
--- Job: mount_0223
--- Date: 2026-12-17
 -- Author: acore-resouces build-mount-patch
 -- Database: db-world
 -- ============================================================

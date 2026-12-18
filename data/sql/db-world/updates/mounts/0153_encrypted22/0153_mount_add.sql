@@ -1,8 +1,6 @@
 -- ============================================================
 -- mod-custom-content: 自定义坐骑：大理石雷霆之翼
 -- Resource ID: 0153
--- Job: mount_0153
--- Date: 2026-12-17
 -- Author: acore-resouces build-mount-patch
 -- Database: db-world
 -- ============================================================

@@ -1,8 +1,6 @@
 -- ============================================================
 -- mod-custom-content: 自定义坐骑：萨伊尔，海妖之目
 -- Resource ID: 0402
--- Job: mount_0402
--- Date: 2026-12-17
 -- Author: acore-resouces build-mount-patch
 -- Database: db-world
 -- ============================================================

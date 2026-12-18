@@ -1,8 +1,6 @@
 -- ============================================================
 -- mod-custom-content: 自定义坐骑：大理石暴风之爪
 -- Resource ID: 0152
--- Job: mount_0152
--- Date: 2026-12-17
 -- Author: acore-resouces build-mount-patch
 -- Database: db-world
 -- ============================================================

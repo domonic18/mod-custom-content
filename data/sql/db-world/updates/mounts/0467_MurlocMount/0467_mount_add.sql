@@ -1,8 +1,6 @@
 -- ============================================================
 -- mod-custom-content: 自定义坐骑：奔波尔鲲
 -- Resource ID: 0467
--- Job: mount_0467
--- Date: 2026-12-17
 -- Author: acore-resouces build-mount-patch
 -- Database: db-world
 -- ============================================================

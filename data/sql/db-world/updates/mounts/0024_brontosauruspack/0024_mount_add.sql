@@ -1,8 +1,6 @@
 -- ============================================================
 -- mod-custom-content: 自定义坐骑：雄壮商队雷龙
 -- Resource ID: 0024
--- Job: mount_0024
--- Date: 2026-12-13
 -- Author: acore-resouces build-mount-patch
 -- Database: db-world
 -- ============================================================
