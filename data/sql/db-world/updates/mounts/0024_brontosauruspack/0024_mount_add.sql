@@ -27,8 +27,8 @@ VALUES (9140021, 46598, 1, 0);
 
 DELETE FROM `vehicle_template_accessory` WHERE `entry` = 9140021 AND `seat_id` = 1;
 INSERT INTO `vehicle_template_accessory` (`entry`, `accessory_entry`, `seat_id`, `minion`, `description`, `summontype`, `summontimer`)
-VALUES (9140021, 32638, 1, 0, '', 6, 30000);
+VALUES (9140021, 32638, 1, 1, '', 6, 30000);
 
 DELETE FROM `vehicle_template_accessory` WHERE `entry` = 9140021 AND `seat_id` = 2;
 INSERT INTO `vehicle_template_accessory` (`entry`, `accessory_entry`, `seat_id`, `minion`, `description`, `summontype`, `summontimer`)
-VALUES (9140021, 8661, 2, 0, '', 6, 30000);
+VALUES (9140021, 8661, 2, 1, '', 6, 30000);
