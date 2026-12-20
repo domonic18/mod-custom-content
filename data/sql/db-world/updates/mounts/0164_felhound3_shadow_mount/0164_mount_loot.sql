@@ -10,4 +10,4 @@ DELETE FROM `gameobject_loot_template` WHERE `Item` = 152815;
 DELETE FROM `item_loot_template` WHERE `Item` = 152815;
 
 INSERT INTO `creature_loot_template` (`Entry`, `Item`, `Reference`, `Chance`, `QuestRequired`, `LootMode`, `GroupId`, `MinCount`, `MaxCount`)
-VALUES (31464, 152815, 0, 1.0, 0, 1, 0, 1, 1);
+VALUES (36538, 152815, 0, 4.0, 0, 1, 0, 1, 1);
